@@ -1,0 +1,52 @@
+start,end,text,speaker,neg,neu,pos,compound,sentiment_category
+3.76,4.441, Namaste!,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+4.722,7.066,Welcome to HindiPod101.com.,SPEAKER_00,0.0,0.4,0.6,0.4588,Positive
+9.551,10.071,Namaste!,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+10.713,11.935,My name is Prerna.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+12.476,13.778,Nice to meet you.,SPEAKER_00,0.0,0.517,0.483,0.4215,Positive
+14.52,14.84,Hi!,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+15.381,16.303,My name is Prerna.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+16.924,17.685,Nice to meet you.,SPEAKER_00,0.0,0.517,0.483,0.4215,Positive
+18.427,22.354,Welcome to HindiPod101.com's Hindi in 3 minutes.,SPEAKER_00,0.0,0.625,0.375,0.4588,Positive
+22.915,26.882,"The fastest, easiest and most fun way to learn Hindi.",SPEAKER_00,0.0,0.556,0.444,0.7501,Positive
+27.807,31.212," In this series, we're going to learn basic Hindi expressions.",SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+31.753,34.176,It's super easy and it only takes three minutes.,SPEAKER_00,0.0,0.507,0.493,0.7783,Positive
+35.058,39.104,"In this lesson, you're going to learn how to introduce yourself in Hindi.",SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+39.845,41.627,There are only two sentences you need to know.,SPEAKER_00,0.0,0.87,0.13,0.0516,Positive
+42.489,44.692,"Namaste, mera naam Prerna hai.",SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+45.293,46.615,Aap se milkar khushi hui.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+47.195,49.038,"Hi, my name is Prerna.",SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+49.619,50.34,Nice to meet you.,SPEAKER_00,0.0,0.517,0.483,0.4215,Positive
+51.502,53.505,Start by saying namaste.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+55.067,57.19,Then say mera naam,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+58.03,61.334, then your name and then say hai.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+62.536,63.517,Please repeat after me.,SPEAKER_00,0.0,0.566,0.434,0.3182,Positive
+64.338,87.447,"namaste mera naam prerna hai Finally, say aap se milkar khushi hui Together we have namaste mera naam prerna hai aap se milkar khushi hui",SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+88.152,90.355, Let's take a closer look at the first sentence.,SPEAKER_00,0.0,0.843,0.157,0.0772,Positive
+91.095,93.018,The first word is namaste.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+93.718,99.725,Namaste in Hindi is equivalent to hello which can be used at any time of the day.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+100.827,101.908,Next is mera.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+102.749,104.551,The word mera means my.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+105.152,110.658,This is a way to refer to yourself which can be used by both men and women.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+110.678,112.38,Next we have naam.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+112.881,115.003,The word naam means name.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+115.439,119.063, Then you say your name and finally we have hair.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+119.664,123.969,Hair is attached to the end of the sentence and literally means to exist.,SPEAKER_00,0.0,0.909,0.091,0.0772,Positive
+125.01,131.317,"In the first sentence, we have the construction mera plus naam plus your name plus hair.",SPEAKER_00,0.0,0.92,0.08,0.0772,Positive
+131.818,135.041,The structure of simple Hindi sentences is different from English.,SPEAKER_00,0.0,0.882,0.118,0.0516,Positive
+135.682,140.147,"In Hindi, the word order is subject, object, verb.",SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+140.87,144.655," The second sentence we have is, Aap se milkar khushi hui.",SPEAKER_00,0.0,0.885,0.115,0.0772,Positive
+145.476,149.522,Aap se milkar khushi hui can be used by both men and women.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+149.982,151.605,"It means, nice to meet you.",SPEAKER_00,0.0,0.641,0.359,0.4215,Positive
+152.145,154.428,It's used when meeting someone for the first time.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+155.31,158.534,Aap se milkar khushi hui.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+159.355,161.578,Aap se milkar khushi hui.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+161.558,163.521, Now it's time for Prerna's points.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+164.382,166.906,Indian people don't generally shake hands.,SPEAKER_00,0.0,0.767,0.233,0.1326,Positive
+167.527,169.67,You're better off using the namasti gesture.,SPEAKER_00,0.0,0.674,0.326,0.4404,Positive
+170.411,174.417,"However, in a business situation, you might want to use a handshake.",SPEAKER_00,0.0,0.874,0.126,0.0772,Positive
+175.018,179.925,Shaking hands is more common in big cities where western customs are more familiar.,SPEAKER_00,0.116,0.884,0.0,-0.1779,Negative
+180.586,182.709,Do you know how we say thank you in Hindi?,SPEAKER_00,0.0,0.783,0.217,0.3612,Positive
+183.41,187.035,You'll learn how to say this and many other words in the next lesson.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+187.716,188.317,Phir milenge.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+188.878,189.439,See you then.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
