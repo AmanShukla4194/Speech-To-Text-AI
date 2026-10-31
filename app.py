@@ -1,3 +1,4 @@
+import torchaudio_patch  # Compatibility fix for torchaudio AudioMetaData
 import os
 import matplotlib.pyplot as plt
 import pandas as pd

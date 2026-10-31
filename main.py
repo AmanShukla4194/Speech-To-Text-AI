@@ -1,3 +1,4 @@
+import torchaudio_patch  # Compatibility fix for torchaudio AudioMetaData
 import os
 
 def process_audio(audio_file_path, status_update=None):

@@ -1,3 +1,4 @@
+import torchaudio_patch  # Compatibility fix for torchaudio AudioMetaData
 import os
 import shutil
 import warnings
