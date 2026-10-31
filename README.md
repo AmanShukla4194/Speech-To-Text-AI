@@ -1,59 +1,124 @@
-# 🎙️ Speech-to-Text with Speaker Diarization and Sentiment Analysis 🎙️
+---
+title: Speech-to-Text & Conversation Intelligence
+emoji: 🎙️
+colorFrom: indigo
+colorTo: blue
+sdk: streamlit
+sdk_version: 1.37.0
+app_file: app.py
+pinned: false
+license: mit
+---
 
- This project showcases a powerful Speech-to-Text system with advanced features like Speaker Diarization, Sentiment Analysis, and integration with Large Language Models (LLMs). We use **WhisperX** for precise transcription and speaker identification, **Vader** for sentiment analysis, and **Groq** for efficient LLM operations.
+# 🎙️ Speech-to-Text & Conversation Intelligence
 
- ## 🛠️ Installation and Setup
+An end-to-end conversation intelligence platform built with **Streamlit**, **WhisperX**, **Pyannote.audio**, **NLTK VADER**, and **Groq LLaMA-3**.
 
- ### Step 1: Clone the Repository
+The application transcribes multi-speaker audio recordings, aligns timestamps at the word/segment level, performs speaker diarization, evaluates speaker sentiment, and generates an automated LLM conversation review.
 
- Clone this repository to your local machine:
+---
 
- ```bash
- git clone [https://github.com/your-username/speech-to-text-project.git](https://github.com/NextGenAIGuy/Speech-To-Text-Project.git)
- cd Speech-To-Text-Project
- ```
+## 🌟 Key Features
 
- ### Step 2: Create a Conda Environment
+- **Accurate Speech Transcription:** Powered by WhisperX with phonetic alignment for millisecond-level word timestamps.
+- **Multi-Speaker Diarization:** Uses Pyannote.audio to identify and distinguish individual voices throughout the audio.
+- **Sentiment Analytics by Speaker:** Analyzes tone (Positive, Neutral, Negative) per segment using VADER sentiment analysis and visualizes distribution per speaker.
+- **AI Conversation Review:** Leverages Groq's LLaMA-3.1-8B model to generate an executive summary, topic detection, and constructive feedback for each speaker.
+- **Instant Demo Mode:** Includes pre-computed sample audio analysis (`AI Advancement.wav`) for zero-wait recruitment previews.
+- **Interactive Audio Playback:** Embedded browser audio player to listen along with aligned transcriptions.
+- **CSV Data Export:** One-click download of all timestamped segments, speaker labels, and sentiment scores.
 
- Create a new Conda environment with Python 3.10:
+---
 
- ```bash
- conda create --name speech-to-text-env python=3.10
- conda activate speech-to-text-env
- ```
+## 🏗️ Architecture & Pipeline
 
- ### Step 3: Install Dependencies
+```text
+Audio File (.wav / .mp3)
+       │
+       ▼
+ 1. WhisperX (Speech-to-Text)
+       │
+       ▼
+ 2. Phonetic Alignment (wav2vec2)
+       │
+       ▼
+ 3. Pyannote Diarization (Speaker Identification)
+       │
+       ▼
+ 4. VADER Sentiment Engine (Positive / Neutral / Negative)
+       │
+       ▼
+ 5. Groq LLaMA-3.1 LLM (Executive Summary & Speaker Review)
+       │
+       ▼
+ 6. Streamlit Interactive Dashboard
+```
 
- Install the required Python packages using `pip`:
+---
 
- ```bash
- pip install -r requirements.txt
- ```
+## 🚀 Free Deployment Guide (Shareable Resume Link)
 
- If you encounter any issues with the installation, you can install WhisperX directly:
+### Option 1: Hugging Face Spaces (Recommended for AI Portfolios)
+Hugging Face Spaces provides **16 GB of RAM for free**, which effortlessly handles PyTorch and Whisper models without memory issues.
 
- ```bash
- pip install whisperx
- ```
+1. Go to [Hugging Face Spaces](https://huggingface.co/spaces) and click **Create new Space**.
+2. Set a name (e.g., `speech-to-text-ai`), select **Streamlit** as the Space SDK, and choose **Public** (Free tier).
+3. Connect your GitHub repository (`amanshukla4194/Speech-To-Text-AI`) or push this code directly via Git.
+4. Navigate to your Space's **Settings** > **Variables and secrets**, and add:
+   - `HF_TOKEN`: Your Hugging Face user access token (with read access).
+   - `groq_api_key`: Your Groq Cloud API key.
+5. Hugging Face will automatically detect `packages.txt` (for FFmpeg) and `requirements.txt`. Within 2–3 minutes, your live URL will be active!
 
- ## 🚀 Usage
+### Option 2: Streamlit Community Cloud
+1. Visit [share.streamlit.io](https://share.streamlit.io/) and log in with your GitHub account.
+2. Click **New app**, select your repository, branch (`main`), and set Main file path to `app.py`.
+3. In **Advanced Settings**, add your environment secrets:
+   ```toml
+   HF_TOKEN = "your_huggingface_token"
+   groq_api_key = "your_groq_api_key"
+   ```
+4. Click **Deploy**.
 
- With the environment set up and dependencies installed, you can run the project to transcribe audio, identify speakers, and perform sentiment analysis.
+---
 
- ### Example Command
+## 💻 Local Setup & Execution
 
- ```bash
- python app.py
- ```
+### Prerequisites
+- Python 3.10 or 3.11
+- FFmpeg installed and added to PATH
+- Optional: CUDA-capable NVIDIA GPU (automatically detected; falls back to CPU if unavailable)
 
- This command will:
- - Transcribe the audio file using **WhisperX**.
- - Identify and diarize different speakers in the audio.
- - Perform sentiment analysis on the transcribed text using **Vader**.
- - Utilize **Groq** for handling large language models, if applicable.
+### 1. Clone & Set Up Environment
+```bash
+git clone https://github.com/amanshukla4194/Speech-To-Text-AI.git
+cd Speech-To-Text-AI
 
- ## 🧩 Key Components
+python -m venv venv
+# Windows:
+venv\Scripts\activate
+# Linux/macOS:
+source venv/bin/activate
+```
 
- - **WhisperX**: For Speech-to-Text and Speaker Diarization.
- - **Vader**: For Sentiment Analysis.
- - **Groq**: For efficient Large Language Model integration.
+### 2. Install Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Environment Variables
+Create a `.env` file in the project root:
+```env
+HF_TOKEN=your_hugging_face_token
+groq_api_key=your_groq_api_key
+```
+
+### 4. Run the Streamlit Application
+```bash
+streamlit run app.py
+```
+Open your browser at `http://localhost:8501`.
+
+---
+
+## 📄 License
+This project is licensed under the [MIT License](LICENSE).

@@ -1,52 +1,193 @@
 start,end,text,speaker,neg,neu,pos,compound,sentiment_category
-3.76,4.441, Namaste!,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-4.722,7.066,Welcome to HindiPod101.com.,SPEAKER_00,0.0,0.4,0.6,0.4588,Positive
-9.551,10.071,Namaste!,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-10.713,11.935,My name is Prerna.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-12.476,13.778,Nice to meet you.,SPEAKER_00,0.0,0.517,0.483,0.4215,Positive
-14.52,14.84,Hi!,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-15.381,16.303,My name is Prerna.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-16.924,17.685,Nice to meet you.,SPEAKER_00,0.0,0.517,0.483,0.4215,Positive
-18.427,22.354,Welcome to HindiPod101.com's Hindi in 3 minutes.,SPEAKER_00,0.0,0.625,0.375,0.4588,Positive
-22.915,26.882,"The fastest, easiest and most fun way to learn Hindi.",SPEAKER_00,0.0,0.556,0.444,0.7501,Positive
-27.807,31.212," In this series, we're going to learn basic Hindi expressions.",SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-31.753,34.176,It's super easy and it only takes three minutes.,SPEAKER_00,0.0,0.507,0.493,0.7783,Positive
-35.058,39.104,"In this lesson, you're going to learn how to introduce yourself in Hindi.",SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-39.845,41.627,There are only two sentences you need to know.,SPEAKER_00,0.0,0.87,0.13,0.0516,Positive
-42.489,44.692,"Namaste, mera naam Prerna hai.",SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-45.293,46.615,Aap se milkar khushi hui.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-47.195,49.038,"Hi, my name is Prerna.",SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-49.619,50.34,Nice to meet you.,SPEAKER_00,0.0,0.517,0.483,0.4215,Positive
-51.502,53.505,Start by saying namaste.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-55.067,57.19,Then say mera naam,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-58.03,61.334, then your name and then say hai.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-62.536,63.517,Please repeat after me.,SPEAKER_00,0.0,0.566,0.434,0.3182,Positive
-64.338,87.447,"namaste mera naam prerna hai Finally, say aap se milkar khushi hui Together we have namaste mera naam prerna hai aap se milkar khushi hui",SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-88.152,90.355, Let's take a closer look at the first sentence.,SPEAKER_00,0.0,0.843,0.157,0.0772,Positive
-91.095,93.018,The first word is namaste.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-93.718,99.725,Namaste in Hindi is equivalent to hello which can be used at any time of the day.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-100.827,101.908,Next is mera.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-102.749,104.551,The word mera means my.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-105.152,110.658,This is a way to refer to yourself which can be used by both men and women.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-110.678,112.38,Next we have naam.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-112.881,115.003,The word naam means name.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-115.439,119.063, Then you say your name and finally we have hair.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-119.664,123.969,Hair is attached to the end of the sentence and literally means to exist.,SPEAKER_00,0.0,0.909,0.091,0.0772,Positive
-125.01,131.317,"In the first sentence, we have the construction mera plus naam plus your name plus hair.",SPEAKER_00,0.0,0.92,0.08,0.0772,Positive
-131.818,135.041,The structure of simple Hindi sentences is different from English.,SPEAKER_00,0.0,0.882,0.118,0.0516,Positive
-135.682,140.147,"In Hindi, the word order is subject, object, verb.",SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-140.87,144.655," The second sentence we have is, Aap se milkar khushi hui.",SPEAKER_00,0.0,0.885,0.115,0.0772,Positive
-145.476,149.522,Aap se milkar khushi hui can be used by both men and women.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-149.982,151.605,"It means, nice to meet you.",SPEAKER_00,0.0,0.641,0.359,0.4215,Positive
-152.145,154.428,It's used when meeting someone for the first time.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-155.31,158.534,Aap se milkar khushi hui.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-159.355,161.578,Aap se milkar khushi hui.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-161.558,163.521, Now it's time for Prerna's points.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-164.382,166.906,Indian people don't generally shake hands.,SPEAKER_00,0.0,0.767,0.233,0.1326,Positive
-167.527,169.67,You're better off using the namasti gesture.,SPEAKER_00,0.0,0.674,0.326,0.4404,Positive
-170.411,174.417,"However, in a business situation, you might want to use a handshake.",SPEAKER_00,0.0,0.874,0.126,0.0772,Positive
-175.018,179.925,Shaking hands is more common in big cities where western customs are more familiar.,SPEAKER_00,0.116,0.884,0.0,-0.1779,Negative
-180.586,182.709,Do you know how we say thank you in Hindi?,SPEAKER_00,0.0,0.783,0.217,0.3612,Positive
-183.41,187.035,You'll learn how to say this and many other words in the next lesson.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-187.716,188.317,Phir milenge.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
-188.878,189.439,See you then.,SPEAKER_00,0.0,1.0,0.0,0.0,Neutral
+0.031,3.718," This message comes from Normal Gossip, a Radiotopia podcast.",SPEAKER_00,0.195,0.805,0.0,-0.1779,Negative
+4.219,13.197,"Join host Rachel Hampton as she shares juicy, strange, funny, and utterly banal gossip about people you'll never know and never meet.",SPEAKER_00,0.135,0.605,0.26,0.5456,Positive
+13.217,16.183,Subscribe to Normal Gossip wherever you get your podcasts.,SPEAKER_00,0.175,0.825,0.0,-0.1779,Negative
+18.593,26.225, There was what I would say is kind of a magic beans jobs narrative that the tech industry campaigned on.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+26.725,33.756,"Computer science is interesting and important, but it came with this promise of learn to code and you'll be rich and powerful, you'll be the next Mark Zuckerberg.",SPEAKER_07,0.0,0.601,0.399,0.9359,Positive
+34.537,36.24,And that was part of what we believed culturally.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+37.081,39.265,I've been laid off a few times in my life.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+39.946,46.035,Once in 2013 from a motorcycle dealership that in retrospect was totally correct to let me go.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+46.201,51.868," Then again, in 2020, when I was in production for a video series for a company that shuttered without telling us.",SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+52.87,62.342,"And I remember that for a long time, there was a common refrain that some people parroted to newly unemployed folks like myself as soon as they could.",SPEAKER_10,0.0,0.906,0.094,0.3612,Positive
+63.183,65.006,Learn to code.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+67.289,75.82,"I heard these words all the time, like there was an idea that getting a coding job in tech was your one-way ticket out of desperation and into the good life.",SPEAKER_10,0.087,0.756,0.157,0.34,Positive
+76.188,79.411, And this wasn't just true for people already in the workforce.,SPEAKER_10,0.189,0.811,0.0,-0.3252,Negative
+79.891,83.335,STEM education became a priority for both K-12 and colleges.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+84.095,87.478,"But today, learn to code holds almost no weight.",SPEAKER_10,0.228,0.772,0.0,-0.3314,Negative
+88.219,90.141,The tech industry is hemorrhaging jobs.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+90.661,95.426,"According to one estimate, there have been over 700,000 tech workers laid off since 2022.",SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+95.546,105.655,"And according to the Federal Reserve's data released last year, the unemployment rate for computer science grads was double that of art history majors in 2023.",SPEAKER_10,0.104,0.896,0.0,-0.4404,Negative
+106.192,110.057," But this all has me thinking, how did we get here?",SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+110.657,116.284,"And if a cushy position in tech isn't the quote unquote good job anymore, what is?",SPEAKER_10,0.0,0.828,0.172,0.4404,Positive
+117.285,121.55,"I'm joined by Raya Jetta, tech culture reporter for the San Francisco Standard.",SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+121.731,122.892,Thanks for having us.,SPEAKER_10,0.0,0.508,0.492,0.4404,Positive
+122.912,132.163,"And Natasha Singer, technology reporter for the New York Times and author of the upcoming book, Coding Kids, Big Tech's Battle to Remake Public Schools.",SPEAKER_10,0.098,0.902,0.0,-0.3818,Negative
+132.584,133.785,Thanks so much for having us.,SPEAKER_10,0.0,0.633,0.367,0.4404,Positive
+136.853,137.534," Hello, hello.",SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+138.154,146.421,"I'm Brittany Luce, and you're listening to It's Been a Minute from NPR, a show about what's going on in culture and why it doesn't happen by accident.",SPEAKER_10,0.0,0.907,0.093,0.3724,Positive
+153.167,154.929,We gotta talk about what's going on with tech jobs.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+155.429,158.172,There have been a lot of layoffs in the past few years.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+158.532,160.774,Tech companies are getting leaner and leaner.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+161.715,162.996,What's behind these layoffs?,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+163.016,165.038,"Like, is it AI or is it something else?",SPEAKER_10,0.0,0.762,0.238,0.3612,Positive
+165.625,169.21," It is AI, but it's also a bunch of other things.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+169.851,174.619,It might be helpful to look back on tech hiring over the past decade to contextualize this moment.,SPEAKER_06,0.0,0.859,0.141,0.4215,Positive
+174.639,187.959,"So through much of the 2010s, interest rates were low and venture capitalists who fund tech companies when they're still private was spring money at these companies in the hopes that by them going public, they would generate big returns.",SPEAKER_06,0.047,0.824,0.129,0.5719,Positive
+188.52,190.823,"And in this environment, there was loads of hiring.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+190.803,195.59," And then the pandemic happened, which brought big changes to e-commerce and social media.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+195.63,197.172,There was even more hiring.,SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+197.573,208.348,"And so if we're looking at this moment, back to your question, I chalk it up to pandemic over hiring, economic pressures like higher interest rates and economic uncertainty.",SPEAKER_06,0.137,0.702,0.161,0.2023,Positive
+208.949,211.232,"And then of course, the elephant in the room is AI.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+211.692,214.577,It seems like there's a big reshuffling going on.,SPEAKER_06,0.0,0.737,0.263,0.3612,Positive
+215.298,217.08,"You know, it's not just",SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+217.567,224.797, that there are new AI tools that can do some human tasks that tech companies are encouraging employees to use.,SPEAKER_07,0.0,0.848,0.152,0.5267,Positive
+224.857,241.06,"It's that big companies like Microsoft and Google are shifting their priorities to build more and more of these huge data centers, which they're pouring billions of dollars into and moving teams to focus on AI products.",SPEAKER_07,0.0,0.874,0.126,0.6204,Positive
+241.04,247.991," And so it's also that there's much more spending on AI, which may mean there's going to be less spending on human capital.",SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+248.432,260.552,"And then on top of that, Stanford recently did a study called Canaries in the Coal Mine, looking at the jobs that were most vulnerable to being replaced by AI or reduced by AI.",SPEAKER_07,0.063,0.886,0.051,-0.101,Negative
+260.632,266.642,And the top two were call center workers and software engineers.,SPEAKER_07,0.0,0.847,0.153,0.2023,Positive
+266.622,271.309, Part of what we wanted to talk about here was the culture story of this.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+271.65,277.098,"For years when journalists got laid off, for example, the advice a lot of us received was, you know, learn to code.",SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+277.198,282.285,"Like it's this kind of this golden ticket, you know, like beyond that comment being kind of rude.",SPEAKER_10,0.141,0.644,0.215,0.1796,Positive
+282.706,291.679,"I think it speaks to the perception of tech jobs being good jobs, of the tech industry having more of a future than more humanities focused jobs.",SPEAKER_10,0.0,0.799,0.201,0.6983,Positive
+292.681,296.106,Where did that perception come from and how have things changed?,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+296.98,306.113," So somewhere around 2012, we see a kind of increase in prominent tech executives saying,",SPEAKER_07,0.0,0.736,0.264,0.5118,Positive
+306.97,315.422, We have to teach computer science in high schools we have to teach kids learn how to code because these are the jobs of the future these are high paying jobs.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+315.963,327.78,You will if you major in computer science in college right out of college get a hundred thousand dollar job with a fifteen thousand dollar hiring bonus and maybe stock grants of fifty thousand that these jobs would.,SPEAKER_07,0.0,0.863,0.137,0.6597,Positive
+327.76,333.027," set you up for life, they would be interesting, high paying, plus, you know, you'd get to change the world.",SPEAKER_07,0.0,0.876,0.124,0.4019,Positive
+333.567,341.938,And so there was what I would say is kind of a magic beans jobs narrative that the tech industry campaigned on.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+342.399,356.957,"And you saw big companies like Google and Microsoft and nonprofit education groups funded by them, lobbying to get more computer science in schools, developing their own company branded computer science lessons and teaching teachers to teach them.",SPEAKER_07,0.033,0.905,0.063,0.296,Positive
+356.937,364.707," Computer science is interesting and important, but it came with this promise of learn to code and you'll be rich and powerful, you'll be the next Mark Zuckerberg.",SPEAKER_07,0.0,0.601,0.399,0.9359,Positive
+365.008,367.116,And that was part of what we believed culturally.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+367.332,378.008," I was reporting a story on entry-level jobs last year, and I was talking to one computer science professor at UC Berkeley who's been teaching for over two decades.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+378.609,388.404,"And before big tech layoffs became a regular occurrence, many of his students would bag multiple offers from the most prestigious tech companies.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+388.444,395.314,"We're talking Apple, Google, Microsoft, and they would stop by his office to deliberate which one to accept.",SPEAKER_06,0.106,0.769,0.125,0.1027,Positive
+395.294,405.525," In a sign of the times, now at his office hours, students are dropping by, either not being able to land jobs or landing jobs that were not on their wish list.",SPEAKER_06,0.07,0.93,0.0,-0.3089,Negative
+406.006,412.513,"Coding has gone, as you said, from this golden ticket to now being a commoditized skill that anyone can do.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+412.533,418.5,"I think we must talk about the rise of vibe coding tools, which listeners might be familiar with.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+418.48,425.452, It's basically where you can prompt AI in plain English to produce code for you.,SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+425.472,434.787,"I, as someone with no technical skills, I could vibe code an app for myself or tell AI to code something very specific.",SPEAKER_06,0.095,0.905,0.0,-0.296,Negative
+435.288,441.298,That has dramatically decreased the perceived value that people see in computer science.,SPEAKER_06,0.0,0.833,0.167,0.34,Positive
+442.207,446.377, There are many people whose identities are wrapped up in their jobs.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+446.818,458.886,And I think we're in the beginning of a profound shift about what work is and how AI tools will affect it and what kinds of jobs are going to go away.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+459.567,460.249,Stick around.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+463.807,466.57, How could your favorite NPR podcast get any better?,SPEAKER_12,0.0,0.543,0.457,0.7096,Positive
+466.61,470.595,"Well, what if it had bonus features such as extended interviews and zero sponsor breaks?",SPEAKER_12,0.0,0.699,0.301,0.6808,Positive
+471.116,475.301,There is a remarkably easy way to turn that fantasy into reality.,SPEAKER_12,0.0,0.758,0.242,0.4927,Positive
+475.321,476.783,It's called NPR Plus.,SPEAKER_12,0.0,1.0,0.0,0.0,Neutral
+477.043,481.769,You get perks across more than 25 NPR podcasts while supporting the teams that make them.,SPEAKER_12,0.0,0.838,0.162,0.4404,Positive
+482.229,486.895,Make great podcasts even greater by visiting plus.npr.org.,SPEAKER_12,0.0,0.476,0.524,0.765,Positive
+488.208,489.069, This is Ira Glass.,SPEAKER_09,0.0,1.0,0.0,0.0,Neutral
+489.71,493.794,"On This American Life, we look for stories that are surprising that you won't hear anywhere else.",SPEAKER_09,0.0,0.884,0.116,0.2732,Positive
+494.755,496.918,"Like for example, this one astronaut who went to the moon.",SPEAKER_09,0.0,0.8,0.2,0.3612,Positive
+497.859,498.679,You know what he's not into?,SPEAKER_09,0.0,1.0,0.0,0.0,Neutral
+499.961,500.301,Space.,SPEAKER_09,0.0,1.0,0.0,0.0,Neutral
+500.842,502.283,Was it cool to float around weightless?,SPEAKER_09,0.0,0.723,0.277,0.3182,Positive
+503.144,504.726,"No, no, no.",SPEAKER_09,1.0,0.0,0.0,-0.6808,Negative
+506.608,511.093,"This American Life, unexpected stories wherever you get your podcasts.",SPEAKER_09,0.0,1.0,0.0,0.0,Neutral
+513.031,518.119, What allows Olympic figure skaters to land a jump on ice that most of us couldn't land on solid ground?,SPEAKER_08,0.074,0.926,0.0,-0.1139,Negative
+518.439,520.302,And how do snowboarders defy gravity?,SPEAKER_08,0.0,1.0,0.0,0.0,Neutral
+520.542,522.245,Maybe even better than Cynthia Erivo.,SPEAKER_08,0.0,0.633,0.367,0.4404,Positive
+524.428,530.798,Come learn the science that allows Olympic athletes to push the boundaries of what the human body is capable of with ShoreWave.,SPEAKER_08,0.0,0.89,0.11,0.3818,Positive
+531.218,534.263,Listen in the NPR app or wherever you get your podcasts.,SPEAKER_08,0.0,1.0,0.0,0.0,Neutral
+537.044,539.788," On Planet Money, we have covered a lot of topics.",SPEAKER_02,0.0,1.0,0.0,0.0,Neutral
+540.228,543.933,Like just try searching something on the internet and adding Planet Money to the end of it.,SPEAKER_02,0.0,0.865,0.135,0.3612,Positive
+544.313,546.796,"Tariff prices, Planet Money, that's an episode.",SPEAKER_02,0.0,1.0,0.0,0.0,Neutral
+547.357,549.68,"Stop sign war, Planet Money, that too.",SPEAKER_02,0.55,0.45,0.0,-0.7269,Negative
+550.321,552.364,"Alaska halibut derby, Planet Money.",SPEAKER_02,0.0,1.0,0.0,0.0,Neutral
+552.924,555.307,"If you can ask it, we have probably answered it.",SPEAKER_02,0.0,1.0,0.0,0.0,Neutral
+555.708,559.693,"Planet Money, listen on the NPR app or wherever you get your podcasts.",SPEAKER_02,0.0,1.0,0.0,0.0,Neutral
+564.095,569.982," You know, you mentioned that like new grads trying to get into tech are not getting hired, at least not the same way that they were before.",SPEAKER_10,0.0,0.912,0.088,0.3612,Positive
+570.484,572.232,"Natasha, what's going on there?",SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+573.089,574.891," Well, I think a couple of things are going on.",SPEAKER_07,0.0,0.769,0.231,0.2732,Positive
+575.111,587.101,"One is that if you went to a top school like Stanford, MIT, Berkeley, it was always much easier for many kids to get jobs at Microsoft or Google because you were at a top computer science school.",SPEAKER_07,0.0,0.782,0.218,0.7845,Positive
+587.721,602.674,"And even with this learn to code and you'll get a six figure job at a fancy tech company and change the world, that was always hard for students at lesser known state schools or kids at historically black universities or other places that don't have reputations for being top computing schools.",SPEAKER_07,0.027,0.938,0.035,0.1027,Positive
+602.654,610.988, So like this narrative of will magic you into money and power if you can code wasn't true for every college student even before this.,SPEAKER_07,0.083,0.818,0.099,0.1182,Positive
+611.508,618.139,"I think what's changed is, as Raya pointed out, even some students at top computer science schools are having trouble.",SPEAKER_07,0.126,0.791,0.084,-0.2263,Negative
+618.981,624.73,"And first of all, you know, I talked to dozens of students last year about this and they said things like, you know,",SPEAKER_07,0.0,0.894,0.106,0.3612,Positive
+624.71,627.635, I feel gaslit about my career prospects.,SPEAKER_07,0.0,0.694,0.306,0.296,Positive
+627.815,633.925,I think it's also different for them than for students who majored in something else that didn't maybe have this narrative.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+634.185,637.21,They feel more disappointed because they feel they were promised something.,SPEAKER_07,0.228,0.604,0.168,-0.2247,Negative
+637.891,647.747,"In terms of what's happening, tech companies now want employees who are familiar with coding tools because it can make you a more efficient software engineer.",SPEAKER_07,0.0,0.84,0.16,0.5256,Positive
+648.352,655.163, And the students who graduated this year and last year and the year before were not trained to use these tools because they just came up.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+655.804,661.072,And now we see universities scrambling to train kids how to use these AI tools.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+661.713,669.145,And I just did a story last month about how AI has become like the hot new major on many college campuses.,SPEAKER_07,0.0,0.884,0.116,0.3612,Positive
+669.125,675.137, It's interesting because you see schools like MIT where computer science was the number one major.,SPEAKER_07,0.0,0.667,0.333,0.6705,Positive
+675.177,678.484,They began offering a separate major in AI.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+678.845,681.771,It's now the number two major at MIT in the course of a few years.,SPEAKER_07,0.0,0.909,0.091,0.0772,Positive
+682.011,682.472,Wow.,SPEAKER_10,0.0,0.0,1.0,0.5859,Positive
+682.593,684.737,"And like one of the questions is like,",SPEAKER_07,0.0,0.545,0.455,0.6124,Positive
+684.717,690.365, The tech industry is really excited about AI and they're telling us we're going to have an AI driven future and an AI driven economy.,SPEAKER_07,0.0,0.899,0.101,0.4005,Positive
+690.405,698.677,There is a massive interest among students in learning how to use these AI tools both for themselves and for their potential careers.,SPEAKER_07,0.0,0.875,0.125,0.4588,Positive
+699.078,708.531,But there's also this huge potential for the AI bubble to burst for some of the valuations of these AI heavy companies to come down and also for AI to be a fad.,SPEAKER_07,0.0,0.838,0.162,0.6992,Positive
+708.511,716.023, right and that like maybe you don't want an AI plus something degree because four years from now there'll be some other technology that you'll need to know.,SPEAKER_07,0.041,0.875,0.084,0.3134,Positive
+716.984,726.199,I feel like I'm seeing a lot of the same patterns of tech companies going to schools and universities and,SPEAKER_10,0.0,0.872,0.128,0.3612,Positive
+726.179,738.111," exerting a lot of influence over what their curricula look like, you know, in terms of like tech and coding and all of this stuff, maybe 15 and 20 years ago, it feels very similar.",SPEAKER_10,0.0,0.865,0.135,0.6124,Positive
+738.151,749.623,"The pattern feels quite similar now, as far as perhaps trying to convince universities, students, and, you know, job seekers that like, yeah, AI is what's next, and you need to be prepared for it.",SPEAKER_10,0.0,0.783,0.217,0.765,Positive
+750.243,752.946,"I think in public schools, AI is the new coding.",SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+753.854,766.01," And we're seeing Microsoft and Google and OpenAI and others, you know, promote their chat bots, Google Gemini, OpenAI chat, GPT, EDU, Microsoft Copilot for schools, for teachers, for students.",SPEAKER_07,0.0,0.918,0.082,0.3818,Positive
+766.831,773.26,And the difference between the push for coding and the push for AI is like computer science was an established discipline.,SPEAKER_07,0.0,0.889,0.111,0.3612,Positive
+773.3,774.161,It's decades old.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+774.281,775.282,We know how to teach it.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+776.123,778.266,And also it has value.,SPEAKER_07,0.0,0.625,0.375,0.34,Positive
+778.386,783.473,"Like it's just an important thing to study computer science, to understand the world around you since we're so",SPEAKER_07,0.0,0.798,0.202,0.5106,Positive
+783.453,803.824, tech infused in everything we do we want kids to know how the internet works are how their cell phone works are how algorithms show us things and can manipulate us the difference with the push for is that computer science was a discrete subject where is the tech industry is pushing to you know get into every subject in every classroom.,SPEAKER_07,0.0,0.979,0.021,0.0772,Positive
+803.804,814.801," Going beyond college students, looking at people who are already in the workforce, there is this push within tech companies to mandate what they're calling AI fluency.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+814.841,822.472,"It's kind of this new diktat that's being passed to employees by their CEOs, hypercharge your productivity with AI or else.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+823.093,829.423,"One startup founder recently wrote, you know, 100% of new hios must be fluent in AI.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+829.403,840.719, I think in your job you're now expected to be experimenting with how AI can change processes and systems in your job and come up with new workflows and make you more efficient.,SPEAKER_06,0.0,0.909,0.091,0.4754,Positive
+841.14,852.897,"So for example, Amazon CEO Andy Jassy wrote to employees last year to educate themselves and attend workshops and take trainings and experiment with AI whenever they can.",SPEAKER_06,0.0,0.932,0.068,0.2415,Positive
+854.092,865.251, presume as more companies want to adopt AI and boost their efficiency that we see industries outside of just the tech industry asking their employees to experiment with AI.,SPEAKER_06,0.0,0.747,0.253,0.7564,Positive
+866.173,867.916,"Okay, I want to kind of zoom out here.",SPEAKER_10,0.0,0.652,0.348,0.296,Positive
+868.016,871.662,Like we have unpacked all of these,SPEAKER_10,0.0,0.706,0.294,0.3612,Positive
+871.642,877.193, shifts and changes in what previously defined a quote unquote good job.,SPEAKER_10,0.0,0.775,0.225,0.4404,Positive
+877.774,882.443,What are laid off tech workers or new computer science graduates like pivoting to?,SPEAKER_10,0.0,0.839,0.161,0.3612,Positive
+882.823,887.372,"Like, what are the quote unquote good jobs now?",SPEAKER_10,0.0,0.565,0.435,0.6597,Positive
+887.622,891.346," I've talked to college students who are thinking, well, I'd like to build things.",SPEAKER_07,0.0,0.723,0.277,0.5574,Positive
+891.626,896.171,"And because of these coding agents, I probably can't build the kind of things myself anymore I want.",SPEAKER_07,0.0,0.92,0.08,0.0772,Positive
+897.092,898.514,So maybe I'm going to go into architecture.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+899.035,905.822,"But I think you're asking a really profound question, which is, how is the nature of work changing in all fields?",SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+906.403,908.825,And how does that affect what it means to be human?,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+908.885,914.051,"Because at least in the United States, there are many people whose identities are wrapped up in their jobs.",SPEAKER_07,0.0,0.865,0.135,0.4215,Positive
+914.492,915.773,And I think we're,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+916.445,927.536, in the beginning of a profound shift about what work is and how AI tools will affect it and what kinds of jobs are going to go away.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+927.616,936.944,"Like when I talked to high school students, they were like, well, my whole life I wanted to go into computer generated graphic animation, making animated films.",SPEAKER_07,0.0,0.756,0.244,0.7269,Positive
+937.245,938.506,And now AI can do that.,SPEAKER_07,0.0,1.0,0.0,0.0,Neutral
+938.526,942.79,And so maybe I'm going to be a social worker because my dream job is not going to exist in a few years.,SPEAKER_07,0.0,0.909,0.091,0.25,Positive
+942.938,946.99," Raya, have you seen any of this as well?",SPEAKER_10,0.0,0.792,0.208,0.2732,Positive
+947.892,948.434,Absolutely.,SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+948.514,953.488,"I mean, San Francisco is a town.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+953.738,956.042, full of very professionally driven people.,SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+956.163,962.755,"And so I think this is on everyone's mind, regardless of whether you're an entry level vocal or an experienced vocal.",SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+963.256,971.531,"I was talking to one startup founder a few weeks ago, who kind of like summed up the current mood in the valley very well.",SPEAKER_06,0.0,0.82,0.18,0.5574,Positive
+971.571,973.114,And it was that,SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+973.094,981.863, Everyone feels a lot of fear and everybody is worried that their job might be eaten up by ChatGPT6 or ChatGPT7.,SPEAKER_06,0.231,0.769,0.0,-0.6597,Negative
+982.364,989.171,So I think this profound shift that both you and Natasha have alluded to is on everybody's mind here because how could it not be?,SPEAKER_06,0.0,1.0,0.0,0.0,Neutral
+989.231,994.037,This has been extremely eye-opening.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+994.057,995.118,So thank you both so much.,SPEAKER_10,0.0,0.642,0.358,0.4201,Positive
+995.198,995.919,I really appreciate it.,SPEAKER_10,0.0,0.401,0.599,0.4576,Positive
+996.179,997.46,Thanks for having us.,SPEAKER_07,0.0,0.508,0.492,0.4404,Positive
+997.48,1000.063,Thanks so much for asking such provocative questions.,SPEAKER_07,0.0,0.707,0.293,0.4404,Positive
+1001.258,1014.778," That was Raya Jetta, tech culture reporter for the San Francisco Standard, and Natasha Singer, technology reporter for the New York Times, and author of the upcoming book, Coding Kids, Big Tech's Battle to Remake Public Schools.",SPEAKER_10,0.067,0.933,0.0,-0.3818,Negative
+1015.739,1019.305,This episode of It's Been A Minute was produced by Liam McBain.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+1019.765,1022.389,This episode was edited by Nina Potthuck.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+1022.369,1025.412, Engineering support came from Tiffany Veracastro.,SPEAKER_10,0.0,0.649,0.351,0.4019,Positive
+1025.752,1028.055,Our supervising producer is Barton Girdwood.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+1028.495,1030.998,Our VP of programming is Yolanda Sangueni.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+1031.578,1031.959,All right.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+1032.279,1035.142,That's all for this episode of It's Bit A Minute from NPR.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+1035.602,1036.663,I'm Brittany Luce.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+1036.683,1037.164,Talk soon.,SPEAKER_10,0.0,1.0,0.0,0.0,Neutral
+1044.391,1051.498,"On the Throughline podcast from NPR, the former slaveholder who took on the KKK and won.",SPEAKER_03,0.0,0.802,0.198,0.5719,Positive
+1052.052,1063.311, He became more and more and more militant as time went on.,SPEAKER_01,0.0,1.0,0.0,0.0,Neutral
+1066.885,1070.868," Do you ever feel like no matter how many hours of sleep you got, you're still fatigued?",SPEAKER_05,0.217,0.613,0.17,-0.25,Negative
+1071.249,1076.934,We have to be able to differentiate sleep from the different ways that we can rest.,SPEAKER_11,0.0,1.0,0.0,0.0,Neutral
+1077.294,1083.579,"On the Life Kit podcast, the seven types of rest and why each one is important to living a full, healthy life.",SPEAKER_05,0.0,0.809,0.191,0.5423,Positive
+1084.0,1091.246,Listen to the Life Kit podcast in the NPR app or wherever you get your podcasts.,SPEAKER_05,0.0,1.0,0.0,0.0,Neutral
+1091.266,1092.727,It is hard to get a house.,SPEAKER_04,0.219,0.781,0.0,-0.1027,Negative
+1093.288,1094.589,Getting that down payment together?,SPEAKER_04,0.0,1.0,0.0,0.0,Neutral
+1094.629,1095.93,Brutal.,SPEAKER_04,1.0,0.0,0.0,-0.6249,Negative
+1096.653,1099.739, You shipped off to Djibouti to afford a down payment for a house?,SPEAKER_04,0.0,1.0,0.0,0.0,Neutral
+1100.0,1100.26,"Yes, sir.",SPEAKER_04,0.0,0.27,0.73,0.4019,Positive
+1100.28,1101.623,100%.,SPEAKER_04,0.0,1.0,0.0,0.0,Neutral
+1101.984,1108.016,"On Planet Money, the high price of housing, what the Trump administration is trying to do about it, and will it work?",SPEAKER_04,0.0,1.0,0.0,0.0,Neutral
+1108.597,1111.202,Listen on the NPR app or wherever you get your podcasts.,SPEAKER_04,0.0,1.0,0.0,0.0,Neutral

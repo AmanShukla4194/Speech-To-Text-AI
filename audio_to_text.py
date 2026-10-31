@@ -1,59 +1,71 @@
-import whisperx
-import pandas as pd
-import warnings
-warnings.filterwarnings("ignore")
-
-from dotenv import load_dotenv
-load_dotenv()
-
 import os
-import torch
+import shutil
+import warnings
+from pathlib import Path
 
+import pandas as pd
+import torch
+import whisperx
+from dotenv import load_dotenv
 from whisperx.diarize import DiarizationPipeline
 
-hf_token = os.getenv("HF_TOKEN")
+warnings.filterwarnings("ignore")
+load_dotenv()
+
+hf_token = os.getenv("HF_TOKEN") or os.getenv("HUGGINGFACE_TOKEN")
 
 
 class AudioTranscription:
     def __init__(self, batch_size=2):
-        # self.device = "cuda" if torch.cuda.is_available() else "cpu"
-        # self.batch_size = batch_size
-        # self.compute_type = "float16" if self.device == "cuda" else "int8"
-
-        # 🔥 Force GPU
-        if not torch.cuda.is_available():
-            raise RuntimeError("CUDA is not available. GPU is required to run this project.")
-
-        self.device = "cuda"
+        # Auto-detect CUDA GPU, fallback to CPU
+        self.device = "cuda" if torch.cuda.is_available() else "cpu"
         self.batch_size = batch_size
-        self.compute_type = "float16"
+        self.compute_type = "float16" if self.device == "cuda" else "int8"
 
-        print("Using GPU:", torch.cuda.get_device_name(0))
+        if self.device == "cuda":
+            print(f"Using GPU: {torch.cuda.get_device_name(0)}")
+            model_name = "medium"
+        else:
+            print("CUDA not available. Using CPU with int8 precision and 'base' model for speed.")
+            model_name = "base"
 
-        # Load Whisper model
+        print(f"Loading WhisperX model '{model_name}' on {self.device}...")
         self.model = whisperx.load_model(
-            "medium",
+            model_name,
             self.device,
             compute_type=self.compute_type
         )
 
-        # Load diarization pipeline (CORRECT FOR 3.7.6)
+        if not hf_token:
+            print("Warning: HF_TOKEN is not set. Speaker diarization requires a Hugging Face token.")
+
+        print(f"Loading Diarization pipeline on {self.device}...")
         self.diarize_model = DiarizationPipeline(
             use_auth_token=hf_token,
             device=self.device
         )
 
     def transcribe_audio(self, audio_file):
+        audio_path = Path(audio_file)
+        if not audio_path.exists():
+            raise FileNotFoundError(f"Audio file not found: {audio_path.resolve()}")
 
-        audio = whisperx.load_audio(audio_file)
+        if shutil.which("ffmpeg") is None:
+            raise RuntimeError(
+                "FFmpeg is not installed or is not available in PATH. "
+                "Please install FFmpeg or ensure it is added to your environment."
+            )
 
-        # 1️⃣ Transcribe
+        print(f"Loading audio from {audio_path.name}...")
+        audio = whisperx.load_audio(str(audio_path))
+
+        print("Transcribing audio...")
         result = self.model.transcribe(
             audio,
             batch_size=self.batch_size
         )
 
-        # 2️⃣ Align
+        print(f"Aligning transcript for language: {result.get('language', 'en')}...")
         model_a, metadata = whisperx.load_align_model(
             language_code=result["language"],
             device=self.device
@@ -68,20 +80,31 @@ class AudioTranscription:
             return_char_alignments=False
         )
 
-        # 3️⃣ Diarize
-        diarize_segments = self.diarize_model(audio)
-
-        result = whisperx.assign_word_speakers(
-            diarize_segments,
-            result
-        )
+        print("Performing speaker diarization...")
+        try:
+            diarize_segments = self.diarize_model(audio)
+            result = whisperx.assign_word_speakers(
+                diarize_segments,
+                result
+            )
+        except Exception as e:
+            print(f"Warning during diarization: {e}")
+            # If diarization fails, assign default speaker labels so pipeline continues
+            for segment in result.get("segments", []):
+                if "speaker" not in segment:
+                    segment["speaker"] = "SPEAKER_00"
 
         return result
 
     def convert_to_df(self, result):
-        if result is None:
+        if result is None or "segments" not in result:
             return None
 
         df = pd.DataFrame(result["segments"])
+        # Ensure expected columns exist
+        for col in ["start", "end", "text", "speaker"]:
+            if col not in df.columns:
+                df[col] = "Unknown" if col == "speaker" else ""
+
         df = df[["start", "end", "text", "speaker"]]
         return df
