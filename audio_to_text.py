@@ -70,7 +70,7 @@ class AudioTranscription:
         else:
             print("Notice: Diarization pipeline skipped (HF_TOKEN not set or DiarizationPipeline unavailable).")
 
-    def transcribe_audio(self, audio_file):
+    def transcribe_audio(self, audio_file, max_duration_sec=180):
         audio_path = Path(audio_file)
         if not audio_path.exists():
             raise FileNotFoundError(f"Audio file not found: {audio_path.resolve()}")
@@ -84,16 +84,24 @@ class AudioTranscription:
         print(f"Loading audio from {audio_path.name}...")
         audio = whisperx.load_audio(str(audio_path))
 
+        # Cloud stability guard: cap large audio files to max_duration_sec
+        sample_rate = 16000
+        total_sec = len(audio) / sample_rate
+        if max_duration_sec and total_sec > max_duration_sec:
+            print(f"Notice: Audio duration ({total_sec:.1f}s) exceeds {max_duration_sec}s limit. Trimming to first {max_duration_sec}s for cloud CPU stability.")
+            audio = audio[: int(max_duration_sec * sample_rate)]
+
         print("Transcribing audio...")
         result = self.model.transcribe(
             audio,
             batch_size=self.batch_size
         )
 
-        print(f"Aligning transcript for language: {result.get('language', 'en')}...")
+        lang = result.get("language", "en")
+        print(f"Aligning transcript for language: {lang}...")
         try:
             model_a, metadata = whisperx.load_align_model(
-                language_code=result["language"],
+                language_code=lang,
                 device=self.device
             )
             result = whisperx.align(
@@ -104,6 +112,10 @@ class AudioTranscription:
                 self.device,
                 return_char_alignments=False
             )
+            # Free alignment model memory immediately
+            del model_a
+            import gc
+            gc.collect()
         except Exception as e:
             print(f"Warning during alignment: {e}")
 
