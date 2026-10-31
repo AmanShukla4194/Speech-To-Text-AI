@@ -109,7 +109,7 @@ def display_analytics(df, audio_path=None):
     with tab1:
         st.subheader("Timestamped Transcript with Speaker Diarization")
         display_cols = [c for c in ['start', 'end', 'speaker', 'text', 'sentiment_category'] if c in df.columns]
-        st.dataframe(df[display_cols], use_container_width=True, height=420)
+        st.dataframe(df[display_cols], width="stretch", height=420)
 
         # CSV Download button
         csv_data = df.to_csv(index=False).encode('utf-8')
@@ -146,7 +146,7 @@ def display_analytics(df, audio_path=None):
 
     with tab3:
         st.subheader("Automated Conversation Intelligence Review")
-        with st.spinner("Analyzing conversation with Groq Llama-3..."):
+        with st.spinner("Analyzing conversation with Groq LLM..."):
             conversation_reviewer = ConversationReviewer()
             conversation = get_conversation(df)
             review_output = conversation_reviewer.review_conversation(conversation)
@@ -160,7 +160,7 @@ st.markdown('<div class="sub-title">Real-time Audio Transcription, Speaker Diari
 
 if os.path.exists(img_path):
     try:
-        st.image(img_path, caption="Audio Intelligence Pipeline", use_container_width=True)
+        st.image(img_path, caption="Audio Intelligence Pipeline", width="stretch")
     except TypeError:
         st.image(img_path, caption="Audio Intelligence Pipeline")
 
@@ -184,13 +184,19 @@ if option == "Use Default Sample Audio":
             display_analytics(precomputed_df, default_audio_path)
         else:
             st.info("Precomputed data not found. Running live AI pipeline...")
-            with st.spinner("Processing audio with WhisperX, Diarization, and VADER..."):
-                df = process_audio(default_audio_path)
+            with st.status("Executing Full AI Pipeline in Real-Time...", expanded=True) as status:
+                status.write("📥 Loading audio file...")
+                df = process_audio(default_audio_path, status_update=lambda msg: status.write(f"🔄 {msg}"))
+                status.update(label="✅ Processing complete!", state="complete", expanded=False)
             display_analytics(df, default_audio_path)
     else:
+        st.sidebar.caption("⚡ Live processing actually runs WhisperX, Diarization, and VADER on the audio file from scratch.")
         if st.sidebar.button("🚀 Start Live Processing", type="primary"):
-            with st.spinner("Processing audio with WhisperX, Diarization, and VADER..."):
-                df = process_audio(default_audio_path)
+            with st.status("🧠 Executing Full AI Pipeline in Real-Time...", expanded=True) as status:
+                status.write("📥 Loading audio file: 'AI Advancement.wav'...")
+                df = process_audio(default_audio_path, status_update=lambda msg: status.write(f"🔄 {msg}"))
+                status.write("📊 Finalizing speaker timestamps and sentiment metrics...")
+                status.update(label="✅ Live AI Pipeline Execution Complete!", state="complete", expanded=False)
             display_analytics(df, default_audio_path)
         else:
             st.info("Click 'Start Live Processing' in the sidebar to run the full WhisperX pipeline live.")
@@ -203,11 +209,15 @@ elif option == "Upload an Audio File":
         if file_path:
             st.sidebar.success(f"Uploaded: {uploaded_file.name}")
             if st.sidebar.button("🚀 Transcribe & Analyze", type="primary"):
-                with st.spinner("Running WhisperX Transcription, Speaker Diarization & Sentiment Analysis..."):
+                with st.status("🧠 Processing Uploaded Audio with Full AI Stack...", expanded=True) as status:
                     try:
-                        df = process_audio(file_path)
+                        status.write("📥 Reading uploaded file...")
+                        df = process_audio(file_path, status_update=lambda msg: status.write(f"🔄 {msg}"))
+                        status.write("📊 Finalizing speaker timestamps and sentiment metrics...")
+                        status.update(label="✅ Audio processing complete!", state="complete", expanded=False)
                         display_analytics(df, file_path)
                     except Exception as e:
+                        status.update(label="❌ Pipeline encountered an error", state="error")
                         st.error(f"Error during audio processing: {e}")
             else:
                 st.info("Click 'Transcribe & Analyze' in the sidebar to begin processing your uploaded audio.")
