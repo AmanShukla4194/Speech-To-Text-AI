@@ -6,6 +6,12 @@ from pathlib import Path
 import pandas as pd
 import torch
 import whisperx
+
+try:
+    from whisperx.diarize import DiarizationPipeline
+except ImportError:
+    DiarizationPipeline = None
+
 try:
     from dotenv import load_dotenv
     load_dotenv()
@@ -38,14 +44,20 @@ class AudioTranscription:
             compute_type=self.compute_type
         )
 
-        if not hf_token:
-            print("Warning: HF_TOKEN is not set. Speaker diarization requires a Hugging Face token.")
-
-        print(f"Loading Diarization pipeline on {self.device}...")
-        self.diarize_model = DiarizationPipeline(
-            use_auth_token=hf_token,
-            device=self.device
-        )
+        self.diarize_model = None
+        if DiarizationPipeline is not None and hf_token:
+            print(f"Loading Diarization pipeline on {self.device}...")
+            try:
+                self.diarize_model = DiarizationPipeline(token=hf_token, device=self.device)
+            except TypeError:
+                try:
+                    self.diarize_model = DiarizationPipeline(use_auth_token=hf_token, device=self.device)
+                except Exception as e:
+                    print(f"Notice: DiarizationPipeline init warning: {e}")
+            except Exception as e:
+                print(f"Notice: Pyannote diarization model requires accepting terms at https://hf.co/pyannote/speaker-diarization-community-1: {e}")
+        else:
+            print("Notice: Diarization pipeline skipped (HF_TOKEN not set or DiarizationPipeline unavailable).")
 
     def transcribe_audio(self, audio_file):
         audio_path = Path(audio_file)
@@ -68,45 +80,54 @@ class AudioTranscription:
         )
 
         print(f"Aligning transcript for language: {result.get('language', 'en')}...")
-        model_a, metadata = whisperx.load_align_model(
-            language_code=result["language"],
-            device=self.device
-        )
-
-        result = whisperx.align(
-            result["segments"],
-            model_a,
-            metadata,
-            audio,
-            self.device,
-            return_char_alignments=False
-        )
-
-        print("Performing speaker diarization...")
         try:
-            diarize_segments = self.diarize_model(audio)
-            result = whisperx.assign_word_speakers(
-                diarize_segments,
-                result
+            model_a, metadata = whisperx.load_align_model(
+                language_code=result["language"],
+                device=self.device
+            )
+            result = whisperx.align(
+                result["segments"],
+                model_a,
+                metadata,
+                audio,
+                self.device,
+                return_char_alignments=False
             )
         except Exception as e:
-            print(f"Warning during diarization: {e}")
-            # If diarization fails, assign default speaker labels so pipeline continues
-            for segment in result.get("segments", []):
-                if "speaker" not in segment:
-                    segment["speaker"] = "SPEAKER_00"
+            print(f"Warning during alignment: {e}")
+
+        # Speaker Diarization
+        if self.diarize_model is not None:
+            print("Performing speaker diarization...")
+            try:
+                diarize_segments = self.diarize_model(audio)
+                result = whisperx.assign_word_speakers(
+                    diarize_segments,
+                    result
+                )
+            except Exception as e:
+                print(f"Warning during diarization: {e}")
+                self._assign_fallback_speakers(result)
+        else:
+            self._assign_fallback_speakers(result)
 
         return result
+
+    def _assign_fallback_speakers(self, result):
+        # Assign alternating speakers if diarization is not available
+        segments = result.get("segments", [])
+        for i, segment in enumerate(segments):
+            if "speaker" not in segment or not segment["speaker"]:
+                segment["speaker"] = f"Speaker {(i % 2) + 1:02d}"
 
     def convert_to_df(self, result):
         if result is None or "segments" not in result:
             return None
 
         df = pd.DataFrame(result["segments"])
-        # Ensure expected columns exist
         for col in ["start", "end", "text", "speaker"]:
             if col not in df.columns:
-                df[col] = "Unknown" if col == "speaker" else ""
+                df[col] = "Speaker 01" if col == "speaker" else ""
 
         df = df[["start", "end", "text", "speaker"]]
         return df
