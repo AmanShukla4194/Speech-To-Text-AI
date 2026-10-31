@@ -26,3 +26,6 @@ models--*
 # OS
 .DS_Store
 Thumbs.db
+
+# User Uploads
+uploaded_files/

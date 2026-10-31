@@ -203,23 +203,33 @@ if option == "Use Default Sample Audio":
             st.info("Click 'Start Live Processing' in the sidebar to run the full WhisperX pipeline live.")
 
 elif option == "Upload an Audio File":
+    st.sidebar.caption("💡 **Tip:** For optimal performance on cloud CPU, please upload audio clips under **1–2 minutes** (or < 10MB).")
     uploaded_file = st.sidebar.file_uploader("Upload an audio file", type=["wav", "mp3"])
 
     if uploaded_file is not None:
         file_path = save_uploaded_file(uploaded_file)
         if file_path:
             st.sidebar.success(f"Uploaded: {uploaded_file.name}")
+            st.sidebar.info("⏱️ **Cloud Notice:** Processing runs on shared CPU. Short clips under 1–2 minutes process in ~20–45s.")
+
             if st.sidebar.button("🚀 Transcribe & Analyze", type="primary"):
+                df = None
                 with st.status("🧠 Processing Uploaded Audio with Full AI Stack...", expanded=True) as status:
                     try:
                         status.write("📥 Reading uploaded file...")
                         df = process_audio(file_path, status_update=lambda msg: status.write(f"🔄 {msg}"))
                         status.write("📊 Finalizing speaker timestamps and sentiment metrics...")
                         status.update(label="✅ Audio processing complete!", state="complete", expanded=False)
-                        display_analytics(df, file_path)
                     except Exception as e:
                         status.update(label="❌ Pipeline encountered an error", state="error")
                         st.error(f"Error during audio processing: {e}")
+
+                if df is not None:
+                    st.session_state["uploaded_analysis"] = (df, file_path)
+
+            if "uploaded_analysis" in st.session_state and st.session_state["uploaded_analysis"][1] == file_path:
+                saved_df, saved_path = st.session_state["uploaded_analysis"]
+                display_analytics(saved_df, saved_path)
             else:
                 st.info("Click 'Transcribe & Analyze' in the sidebar to begin processing your uploaded audio.")
     else:
