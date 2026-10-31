@@ -1,8 +1,10 @@
-from audio_to_text import AudioTranscription 
-from sentiment_analysis import SentimentAnalysis
-from speaker_identification import SpeakerNameMapper
+import os
 
 def process_audio(audio_file_path):
+    from audio_to_text import AudioTranscription 
+    from sentiment_analysis import SentimentAnalysis
+    from speaker_identification import SpeakerNameMapper
+
     transcriber = AudioTranscription()
     result = transcriber.transcribe_audio(audio_file_path)
     df = transcriber.convert_to_df(result)

@@ -6,11 +6,13 @@ from pathlib import Path
 import pandas as pd
 import torch
 import whisperx
-from dotenv import load_dotenv
-from whisperx.diarize import DiarizationPipeline
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
 
 warnings.filterwarnings("ignore")
-load_dotenv()
 
 hf_token = os.getenv("HF_TOKEN") or os.getenv("HUGGINGFACE_TOKEN")
 
