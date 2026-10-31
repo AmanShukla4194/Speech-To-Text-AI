@@ -20,7 +20,17 @@ except ImportError:
 
 warnings.filterwarnings("ignore")
 
-hf_token = os.getenv("HF_TOKEN") or os.getenv("HUGGINGFACE_TOKEN")
+def _get_token():
+    val = os.getenv("HF_TOKEN") or os.getenv("HUGGINGFACE_TOKEN")
+    if not val:
+        try:
+            import streamlit as st
+            val = st.secrets.get("HF_TOKEN") or st.secrets.get("HUGGINGFACE_TOKEN")
+        except Exception:
+            pass
+    return val
+
+hf_token = _get_token()
 
 
 class AudioTranscription:

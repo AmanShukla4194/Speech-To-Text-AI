@@ -17,6 +17,12 @@ except ImportError:
 class ConversationReviewer:
     def __init__(self):
         groq_api_key = os.getenv("groq_api_key") or os.getenv("GROQ_API_KEY")
+        if not groq_api_key:
+            try:
+                import streamlit as st
+                groq_api_key = st.secrets.get("groq_api_key") or st.secrets.get("GROQ_API_KEY")
+            except Exception:
+                pass
 
         if not GROQ_AVAILABLE:
             self.output_chain = None
